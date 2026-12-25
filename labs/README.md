@@ -1,6 +1,6 @@
 # GRC Playground Labs
 
-Hands-on GRC practice, one lab at a time. I document the strongest labs in detail and keep the rest to one line each.
+Hands-on GRC practice, one lab at a time. I document the strongest labs in detail and keep the rest to one line each. These are practice scenarios from GRC Playground, a hands-on GRC training platform. The companies and people in them are fictional.
 
 | Lab | What I practised | Key decision |
 |---|---|---|
